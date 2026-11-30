@@ -1,0 +1,5 @@
+model,total parameters,trainable,non-trainable,weight memory (bytes),training artifact size (bytes),training artifact has optimizer state,inference artifact size (bytes),inference artifact size (KiB),inference artifact size (MiB),inference artifact has optimizer state,inference logits max abs diff,parameter compression (x),parameter reduction (%),weight memory compression (x),storage compression (x),storage reduction (%)
+teacher,897802,897354,448,3591208,10840206,True,3646487,3561.0224609375,3.4775609970092773,False,0.0,1.0,0.0,1.0,1.0,0.0
+student_scratch,6186,6186,0,24744,112172,True,53803,52.5419921875,0.05131053924560547,False,0.0,145.13449725185905,99.31098393632449,145.13449725185905,67.77478950987863,98.52452511142916
+student_distilled,6186,6186,0,24744,53821,False,53805,52.5439453125,0.05131244659423828,False,0.0,145.13449725185905,99.31098393632449,145.13449725185905,67.77227023510827,98.52447026411996
+student_distilled_best,6186,6186,0,24744,53821,False,53809,52.5478515625,0.051316261291503906,False,0.0,145.13449725185905,99.31098393632449,145.13449725185905,67.76723224739357,98.52436056950154
