@@ -1,0 +1,6 @@
+,scratch vs Distilled (original),scratch vs Distilled (best)
+both correct,7216,7418
+both incorrect,1994,1940
+"scratch correct, distilled incorrect",502,300
+"scratch incorrect, distilled correct",288,342
+total,10000,10000

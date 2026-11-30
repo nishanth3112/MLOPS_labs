@@ -19,7 +19,7 @@
   "parameters": 6186,
   "compression_vs_teacher_x": 145.1,
   "parameter_reduction_pct": 99.31,
-  "training_time_s": 79.2,
+  "training_time_s": 95.4,
   "source_model_path": "models/experiments/kd_t1_a03.keras",
   "selected_model_path": "models/student_distilled_best.keras"
 }
