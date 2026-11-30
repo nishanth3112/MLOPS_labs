@@ -1,0 +1,25 @@
+{
+  "selected_experiment_id": "kd_t1_a03",
+  "temperature": 1.0,
+  "alpha": 0.3,
+  "selection_criterion": "highest final (epoch 10) validation accuracy",
+  "tie_breakers": [
+    "lowest final validation hard-label cross-entropy",
+    "experiment plan order"
+  ],
+  "candidates": 10,
+  "selection_data": "validation set (6,000 images); the test set was not used",
+  "final_val_accuracy": 0.7881666421890259,
+  "final_val_hard_label_cross_entropy": 0.5799912810325623,
+  "val_accuracy_change_vs_scratch_pp": 0.4999995231628418,
+  "val_accuracy_change_vs_original_kd_pp": 2.599996328353882,
+  "relative_val_error_reduction_vs_scratch_pct": 2.305916115518464,
+  "teacher_gap_recovered_pct": 3.6057652010087513,
+  "remaining_gap_to_teacher_pp": 13.366669416427612,
+  "parameters": 6186,
+  "compression_vs_teacher_x": 145.1,
+  "parameter_reduction_pct": 99.31,
+  "training_time_s": 79.2,
+  "source_model_path": "models/experiments/kd_t1_a03.keras",
+  "selected_model_path": "models/student_distilled_best.keras"
+}
