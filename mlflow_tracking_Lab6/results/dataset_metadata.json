@@ -1,0 +1,79 @@
+{
+  "dataset": "wisconsin_breast_cancer (sklearn.datasets.load_breast_cancer)",
+  "n_samples": 569,
+  "n_features": 30,
+  "feature_names": [
+    "mean radius",
+    "mean texture",
+    "mean perimeter",
+    "mean area",
+    "mean smoothness",
+    "mean compactness",
+    "mean concavity",
+    "mean concave points",
+    "mean symmetry",
+    "mean fractal dimension",
+    "radius error",
+    "texture error",
+    "perimeter error",
+    "area error",
+    "smoothness error",
+    "compactness error",
+    "concavity error",
+    "concave points error",
+    "symmetry error",
+    "fractal dimension error",
+    "worst radius",
+    "worst texture",
+    "worst perimeter",
+    "worst area",
+    "worst smoothness",
+    "worst compactness",
+    "worst concavity",
+    "worst concave points",
+    "worst symmetry",
+    "worst fractal dimension"
+  ],
+  "label_mapping": {
+    "0": "benign",
+    "1": "malignant"
+  },
+  "positive_class": "1 = malignant",
+  "original_sklearn_mapping": {
+    "0": "malignant",
+    "1": "benign"
+  },
+  "split_seed": 42,
+  "split_fractions": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "split_counts": {
+    "train": 397,
+    "validation": 86,
+    "test": 86
+  },
+  "class_counts": {
+    "all": {
+      "benign": 357,
+      "malignant": 212
+    },
+    "train": {
+      "benign": 249,
+      "malignant": 148
+    },
+    "validation": {
+      "benign": 54,
+      "malignant": 32
+    },
+    "test": {
+      "benign": 54,
+      "malignant": 32
+    }
+  },
+  "fingerprints": {
+    "dataset_sha256": "c9dc7a597e102cb4be1d7369bf3271a7cafd9ead4c941406d3ceb2af6cd882ee",
+    "split_sha256": "ea2e867e9d2d8a00221ad732b6748ecf4c4ac472d71fe1072b8e2e1cab5c9263"
+  }
+}

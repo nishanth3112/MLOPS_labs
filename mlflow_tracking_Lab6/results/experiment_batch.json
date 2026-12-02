@@ -1,0 +1,86 @@
+{
+  "experiment_batch_id": "batch-20261202T231353Z-557ceb",
+  "experiment_name": "lab6-breast-cancer-classification",
+  "experiment_id": "2",
+  "tracking_uri": "http://127.0.0.1:5002",
+  "git_commit": "121d1b163bcbbaf75a6f1ccada0cb991ddc4035b",
+  "selection_criteria": [
+    "val_roc_auc desc",
+    "val_f1 desc",
+    "candidate_id asc"
+  ],
+  "runs": [
+    {
+      "candidate_id": "SVM-03",
+      "logging_mode": "autolog",
+      "run_id": "3d84feb80b8e421f90936b07f37d3370",
+      "model_uri": "models:/m-4a44a766412b4d71870c3200f49e1b1f"
+    },
+    {
+      "candidate_id": "SVM-02",
+      "logging_mode": "manual",
+      "run_id": "32f569ad6572492faecea32c057f8080",
+      "model_uri": "models:/m-6e140283bce34873a4dbc4a6fd248df9"
+    },
+    {
+      "candidate_id": "LR-01",
+      "logging_mode": "manual",
+      "run_id": "379868e9304b41b49388a56fea178b87",
+      "model_uri": "models:/m-8c0fd21eb5594bac86c054e020c74443"
+    },
+    {
+      "candidate_id": "LR-02",
+      "logging_mode": "autolog",
+      "run_id": "7ffd6ef11c5f4ef2b59c76cf43799d21",
+      "model_uri": "models:/m-2b0ae749e62a4e04a9fd50b4d414bb2d"
+    },
+    {
+      "candidate_id": "SVM-01",
+      "logging_mode": "autolog",
+      "run_id": "265f9194f74b4c4f9e9f009c34b4d452",
+      "model_uri": "models:/m-18731c29bc674d0b92c28795389f178a"
+    },
+    {
+      "candidate_id": "GB-03",
+      "logging_mode": "manual",
+      "run_id": "710309d474064865884329073b459a49",
+      "model_uri": "models:/m-23d28bc981d841e0a3365eee16bebf90"
+    },
+    {
+      "candidate_id": "GB-02",
+      "logging_mode": "autolog",
+      "run_id": "648822c622384ef3831bce71ddb17e0b",
+      "model_uri": "models:/m-ad9bca460c524727b4514c99b271d71f"
+    },
+    {
+      "candidate_id": "RF-02",
+      "logging_mode": "manual",
+      "run_id": "41146c3ec9c24fcc84646f9edd55090d",
+      "model_uri": "models:/m-07a935fe011f4675b1dea2bf18aa4f55"
+    },
+    {
+      "candidate_id": "RF-03",
+      "logging_mode": "autolog",
+      "run_id": "07fc1ebf501c4ab8aeec3c7ea0b79191",
+      "model_uri": "models:/m-61002c944d7c4290b39d5e029f0a9344"
+    },
+    {
+      "candidate_id": "GB-01",
+      "logging_mode": "manual",
+      "run_id": "db61ad5b27bd432eba4fb3a28ec2e744",
+      "model_uri": "models:/m-eb6f2e01984741e58ea9dddc192ca5b0"
+    },
+    {
+      "candidate_id": "LR-03",
+      "logging_mode": "manual",
+      "run_id": "71ae35b2029e46648e0556a45397b274",
+      "model_uri": "models:/m-4a814d890dcb483db094f17a167f56a6"
+    },
+    {
+      "candidate_id": "RF-01",
+      "logging_mode": "autolog",
+      "run_id": "d20ec91877fa4414b5f593caa4c4ff00",
+      "model_uri": "models:/m-3017217075b242b1a557c21eec7c81ba"
+    }
+  ]
+}
