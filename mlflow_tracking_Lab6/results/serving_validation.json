@@ -1,0 +1,34 @@
+{
+  "registered_model_name": "Lab6BreastCancerClassifier",
+  "version": "1",
+  "alias": "champion",
+  "alias_model_uri": "models:/Lab6BreastCancerClassifier@champion",
+  "source_model_uri": "models:/m-4a44a766412b4d71870c3200f49e1b1f",
+  "source_run_id": "3d84feb80b8e421f90936b07f37d3370",
+  "serving_endpoint": "http://127.0.0.1:5003/invocations",
+  "request_counts": {
+    "valid": 2,
+    "invalid": 1
+  },
+  "prediction_counts": {
+    "single": 1,
+    "batch": 10
+  },
+  "api_vs_direct_agreement": {
+    "single": true,
+    "batch": true
+  },
+  "latency_ms": {
+    "single": 12.4,
+    "batch": 7.0
+  },
+  "invalid_request": {
+    "missing_feature": "mean radius",
+    "client_rejected": true,
+    "client_error": "record 0: missing ['mean radius'], unexpected []",
+    "server_http_status": 400,
+    "server_error_code": "INVALID_PARAMETER_VALUE",
+    "server_error": "Model is missing inputs ['mean radius']."
+  },
+  "input_rows_from": "validation partition (not the held-out test set)"
+}

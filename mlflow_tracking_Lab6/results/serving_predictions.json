@@ -1,0 +1,72 @@
+{
+  "single": {
+    "http_status": 200,
+    "dataset_row_index": [
+      10
+    ],
+    "response": {
+      "predictions": [
+        1
+      ]
+    },
+    "predicted_class_ids": [
+      1
+    ],
+    "predicted_labels": [
+      "malignant"
+    ]
+  },
+  "batch": {
+    "http_status": 200,
+    "dataset_row_index": [
+      61,
+      96,
+      104,
+      115,
+      124,
+      10,
+      12,
+      25,
+      42,
+      43
+    ],
+    "response": {
+      "predictions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "predicted_class_ids": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "predicted_labels": [
+      "benign",
+      "benign",
+      "benign",
+      "benign",
+      "benign",
+      "malignant",
+      "malignant",
+      "malignant",
+      "malignant",
+      "malignant"
+    ]
+  }
+}
