@@ -1,0 +1,13 @@
+{
+  "registered_model_name": "Lab6BreastCancerClassifier",
+  "version": "1",
+  "alias": "champion",
+  "alias_model_uri": "models:/Lab6BreastCancerClassifier@champion",
+  "version_model_uri": "models:/Lab6BreastCancerClassifier/1",
+  "source_model_uri": "models:/m-4a44a766412b4d71870c3200f49e1b1f",
+  "source_training_run_id": "3d84feb80b8e421f90936b07f37d3370",
+  "final_evaluation_run_id": "5724c7d91d444a92a676813406e0008f",
+  "candidate_id": "SVM-03",
+  "experiment_batch_id": "batch-20261202T231353Z-557ceb",
+  "status": "READY"
+}

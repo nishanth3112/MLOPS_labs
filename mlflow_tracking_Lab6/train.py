@@ -20,7 +20,7 @@ from sklearn.datasets import load_breast_cancer
 from sklearn.ensemble import GradientBoostingClassifier, RandomForestClassifier
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import (ConfusionMatrixDisplay, RocCurveDisplay, accuracy_score, average_precision_score,
-                             classification_report, f1_score, log_loss, precision_score, recall_score,
+                             classification_report, confusion_matrix, f1_score, log_loss, precision_score, recall_score,
                              roc_auc_score)
 from sklearn.model_selection import train_test_split
 from sklearn.pipeline import Pipeline
@@ -124,6 +124,14 @@ def validation_metrics(y_true, y_pred, p_malignant):
         "val_average_precision": average_precision_score(y_true, p_malignant),
         "val_log_loss": log_loss(y_true, p_malignant, labels=[0, 1]),
     }
+
+
+def confusion_counts(y_true, y_pred, prefix=""):
+    """Confusion-matrix counts and specificity = TN / (TN + FP) for positive class 1 (malignant)."""
+    tn, fp, fn, tp = (int(v) for v in confusion_matrix(y_true, y_pred, labels=[0, 1]).ravel())
+    out = {"true_positives": tp, "true_negatives": tn, "false_positives": fp, "false_negatives": fn,
+           "correct": tp + tn, "incorrect": fp + fn, "specificity": tn / (tn + fp) if tn + fp else float("nan")}
+    return {prefix + k: v for k, v in out.items()}
 
 
 def git_sha():
