@@ -7,6 +7,7 @@ import json
 import os
 import sys
 import tempfile
+from pathlib import Path
 
 import mlflow
 from mlflow import MlflowClient
@@ -50,5 +51,9 @@ with tempfile.TemporaryDirectory() as d:
 # Registry check: a successful search proves the backend serves the Model Registry API.
 models = client.search_registered_models()
 check(isinstance(models, list), f"model registry reachable ({len(models)} registered models)")
+
+# The notebook and tests identify this lab's server by this run (train.SMOKE_TEST_RUN_ID).
+(Path(__file__).parent / "results" / "smoke_test_run.json").write_text(json.dumps(
+    {"experiment_name": EXPERIMENT_NAME, "run_name": r.info.run_name, "run_id": run_id}, indent=2) + "\n")
 
 print(f"\nALL CHECKS PASSED  tracking_uri={TRACKING_URI}  experiment={EXPERIMENT_NAME}  run_id={run_id}")

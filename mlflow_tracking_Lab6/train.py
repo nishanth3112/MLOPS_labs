@@ -33,7 +33,9 @@ warnings.filterwarnings("ignore", message="Hint: Inferred schema contains intege
 SEED = 42
 VALIDATION_SIZE, TEST_SIZE = 0.15, 0.15
 LABELS = {0: "benign", 1: "malignant"}
-SMOKE_TEST_RUN_ID = "6d07ed0c2e364d9f85c45aa3314126c3"
+# Written by smoke_test.py; this run exists only in this lab's tracking database, so finding it
+# identifies the Lab 6 server (a health check alone cannot tell two MLflow servers apart).
+SMOKE_TEST_RUN_ID = json.loads((Path(__file__).parent / "results" / "smoke_test_run.json").read_text())["run_id"]
 
 # family -> (estimator class, fixed params shared by the family, needs StandardScaler)
 FAMILIES = {
