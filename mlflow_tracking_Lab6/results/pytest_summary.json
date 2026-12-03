@@ -1,0 +1,12 @@
+{
+  "command": "python -m pytest tests/",
+  "exit_code": 0,
+  "tests": 32,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": 32,
+  "unit_tests_file": "tests/test_pipeline.py",
+  "integration_tests_file": "tests/test_serving.py",
+  "summary_line": "32 passed in 2.53s"
+}

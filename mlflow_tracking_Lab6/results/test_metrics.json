@@ -1,0 +1,19 @@
+{
+  "candidate_id": "SVM-03",
+  "model_uri": "models:/m-4a44a766412b4d71870c3200f49e1b1f",
+  "test_accuracy": 0.9883720930232558,
+  "test_precision": 1.0,
+  "test_recall": 0.96875,
+  "test_f1": 0.9841269841269841,
+  "test_roc_auc": 0.9988425925925927,
+  "test_average_precision": 0.9981617647058824,
+  "test_log_loss": 0.07128813734698264,
+  "test_true_positives": 31,
+  "test_true_negatives": 54,
+  "test_false_positives": 0,
+  "test_false_negatives": 1,
+  "test_correct": 85,
+  "test_incorrect": 1,
+  "test_specificity": 1.0,
+  "test_n_samples": 86
+}

@@ -1,0 +1,33 @@
+{
+  "experiment_name": "lab6-breast-cancer-classification",
+  "experiment_id": "2",
+  "experiment_batch_id": "batch-20261202T231353Z-557ceb",
+  "candidate_id": "SVM-03",
+  "source_run_id": "3d84feb80b8e421f90936b07f37d3370",
+  "model_uri": "models:/m-4a44a766412b4d71870c3200f49e1b1f",
+  "model_family": "svm",
+  "hyperparameters": {
+    "C": 10.0,
+    "kernel": "rbf",
+    "probability": true
+  },
+  "validation_metrics": {
+    "val_accuracy": 0.9883720930232558,
+    "val_average_precision": 1.0,
+    "val_f1": 0.9841269841269841,
+    "val_log_loss": 0.0626536454873976,
+    "val_precision": 1.0,
+    "val_recall": 0.96875,
+    "val_roc_auc": 1.0
+  },
+  "dataset_fingerprint": "c9dc7a597e102cb4be1d7369bf3271a7cafd9ead4c941406d3ceb2af6cd882ee",
+  "split_fingerprint": "ea2e867e9d2d8a00221ad732b6748ecf4c4ac472d71fe1072b8e2e1cab5c9263",
+  "selection_criteria": [
+    "val_roc_auc desc",
+    "val_f1 desc",
+    "candidate_id asc"
+  ],
+  "random_seed": 42,
+  "test_data_used_for_selection": false,
+  "selected_at_utc": "2026-12-02T23:28:21+00:00"
+}
